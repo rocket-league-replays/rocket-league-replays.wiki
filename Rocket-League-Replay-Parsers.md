@@ -10,7 +10,10 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 * [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)
 
-### C# #
+### C++
+
+* [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)
+### C#
 
 * [jjbott/RocketLeageReplayParser](https://github.com/jjbott/RocketLeageReplayParser)
 * [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)
