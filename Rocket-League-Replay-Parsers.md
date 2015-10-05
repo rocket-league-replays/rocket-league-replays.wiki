@@ -1,4 +1,4 @@
-There is an active discussion on the parsing of Rocket League replay files on the [Psyonix forums](http://www.psyonix.com/forum/viewtopic.php?f=33&t=13656).
+There is an active discussion on the parsing of Rocket League replay files on the [Psyonix forums](http://www.psyonix.com/forum/viewtopic.php?f=33&t=13656). There is some old discussion [on Reddit](https://www.reddit.com/r/RocketLeague/comments/3et5yx/after_a_weekend_of_picking_through_replay_files_i/).
 
 ### Python
 
@@ -13,3 +13,8 @@ There is an active discussion on the parsing of Rocket League replay files on th
 ### C# #
 
 * [jjbott/RocketLeageReplayParser](https://github.com/jjbott/RocketLeageReplayParser)
+* [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)
+
+### Haskell
+
+* [taylorfausak/octane](https://gitlab.com/taylorfausak/octane)
