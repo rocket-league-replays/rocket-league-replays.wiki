@@ -1,3 +1,5 @@
+There is an active discussion on the parsing of Rocket League replay files on the [Psyonix forums](http://www.psyonix.com/forum/viewtopic.php?f=33&t=13656).
+
 ### Python
 
 * [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)
