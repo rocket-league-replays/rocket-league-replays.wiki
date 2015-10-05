@@ -1,0 +1,13 @@
+### Python
+
+* [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)
+* [danielsamuels/rl_replay_parser](https://github.com/danielsamuels/rl_replay_parser) (forked from [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser))
+* [danielsamuels/rocket-league-replays](https://github.com/danielsamuels/rocket-league-replays/blob/5662a29091f2982105e76757b80a0de47e799302/rocket_league/utils/replay_parser.py) (uses an older version of [rl_replay_parser](https://github.com/danielsamuels/danielsamuels/rl_replay_parser))
+
+### PHP
+
+* [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)
+
+### C#
+
+* [jjbott/RocketLeageReplayParser](https://github.com/jjbott/RocketLeageReplayParser)
