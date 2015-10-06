@@ -16,7 +16,7 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 ### C# #
 
-* [jjbott/RocketLeageReplayParser](https://github.com/jjbott/RocketLeageReplayParser)
+* [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeageReplayParser)
 * [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)
 
 ### Haskell
