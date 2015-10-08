@@ -8,4 +8,4 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | C++      | Desktop application | Yes            | No                   | No          |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | C#       | Library?            | Yes            | In progress          | No          |
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | C#       | Desktop application | Yes            | No                   | No          |
-| [taylorfausak/octane](https://gitlab.com/taylorfausak/octane)                                              | Haskell  | Library             | Yes            | In progress          |             |
+| [taylorfausak/octane](https://gitlab.com/taylorfausak/octane)                                              | Haskell  | Library             | Yes            | In progress          | No          |
