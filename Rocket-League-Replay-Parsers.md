@@ -3,7 +3,7 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | Project                                                                                                    | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|----------|---------------------|----------------|----------------------|-------------|
 | [danielsamuels/rocket-league-replay-parser](https://github.com/danielsamuels/rocket-league-replay-parser)  | Python   | Library             | Yes            | In progress          | No          |
-| [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Python   | Library             | Yes            | No                   | No          |
+| [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Python   | Library             | Yes            | In progress                   | No          |
 | [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | PHP      | Library             | Yes            | In progress          | No          |
 | [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | C++      | Desktop application | Yes            | No                   | No          |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | C#       | Library?            | Yes            | In progress          | No          |
