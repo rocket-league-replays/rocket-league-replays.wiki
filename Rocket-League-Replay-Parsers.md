@@ -6,6 +6,6 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Python   | Library             | Yes            | In progress                   | No          |
 | [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | PHP      | Library             | Yes            | In progress          | No          |
 | [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | C++      | Desktop application | Yes            | No                   | No          |
-| [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | C#       | Library?            | Yes            | In progress          | No          |
+| [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | C#       | Library            | Yes            | In progress          | No          |
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | C#       | Desktop application | Yes            | No                   | No          |
 | [taylorfausak/octane](https://gitlab.com/taylorfausak/octane)                                              | Haskell  | Library             | Yes            | In progress          | No          |
