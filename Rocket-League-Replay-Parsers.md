@@ -9,3 +9,4 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | C#       | Library             | Yes            | Parsed, but not fully analyzed and interpreted (still has data with unknown meaning)         | No          |
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | C#       | Desktop application | Yes            | No                   | No          |
 | [taylorfausak/octane](https://github.com/tfausak/octane)                                                   | Haskell  | Library             | Yes            | No                   | No          |
+| [Galile0/pyrope](https://github.com/Galile0/pyrope)                                                        | Python   | Library             | Yes            | Yes                  | No          |
