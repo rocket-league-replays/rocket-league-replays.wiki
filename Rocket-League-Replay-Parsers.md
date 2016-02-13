@@ -2,7 +2,7 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 | Project                                                                                                    | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|----------|---------------------|----------------|----------------------|-------------|
-| [danielsamuels/rocket-league-replay-parser](https://github.com/danielsamuels/rocket-league-replay-parser)  | Python   | Library             | Yes            | In progress          | No          |
+| [rocket-league-replays/rocket-league-replay-parser](https://github.com/rocket-league-replays/rocket-league-replay-parser)  | Python   | Library             | Yes            | In progress          | No          |
 | [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Python   | Library             | Yes            | In progress          | No          |
 | [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | PHP      | Library             | Yes            | In progress          | No          |
 | [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir)                                                  | Elixir   | Library             | Yes            | In progress          | No          |
@@ -11,3 +11,4 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | C#       | Desktop application | Yes            | No                   | No          |
 | [taylorfausak/octane](https://github.com/tfausak/octane)                                                   | Haskell  | Library             | Yes            | No                   | No          |
 | [Galile0/pyrope](https://github.com/Galile0/pyrope)                                                        | Python   | Library             | Yes            | Yes                  | No          |
+| [rocket-league-replays/rocket-league-replay-parser-js](https://github.com/rocket-league-replays/rocket-league-replay-parser-js) | Javascript | Library | Yes | No | No          |
