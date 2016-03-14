@@ -3,7 +3,7 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | Project                                                                                                    | Status      | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|-------------|----------|----------------|----------------------|-------------|---|
 | [Galile0/pyrope](https://github.com/Galile0/pyrope)                                                        | Semi-active | Python   | Library             | Yes            | Yes                  | No          |
-| [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Abandoned | Javascript | Library | Yes | Yes | No          |
+| [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Active | Javascript | Library | Yes | Yes | No          |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | Active |C#       | Library             | Yes            | Parsed, but not fully analyzed and interpreted (still has data with unknown meaning)         | No          |
 | [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Abandoned | Python   | Library             | Yes            | In progress          | No          |
 | [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | Abandoned? | PHP      | Library             | Yes            | In progress          | No          |
