@@ -11,6 +11,6 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir)                                                  | Active | Elixir   | Library             | Yes            | In progress          | No          |
 | [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | Semi-active | C++      | Desktop application | Yes            | No                   | No          |
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | Abandoned | C#       | Desktop application | Yes            | No                   | No          |
-| [taylorfausak/octane](https://github.com/tfausak/octane)                                                   | Active | Haskell  | Library             | Yes            | No                   | No          |
+| [taylorfausak/octane](https://github.com/tfausak/octane)                                                   | Active | Haskell  | Library             | Yes            | Yes                   | No          |
 | [rlr/rocket-league-replay-parser](https://github.com/rocket-league-replays/rocket-league-replay-parser)  | Abandoned | Python   | Library             | Yes            | No          | No          |
 | [rlr/rocket-league-replay-parser-js](https://github.com/rocket-league-replays/rocket-league-replay-parser-js) | Abandoned | Javascript | Library | Yes | No | No          |
