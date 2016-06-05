@@ -7,8 +7,8 @@ There is an active discussion on the parsing of Rocket League replay files on th
 | [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Active | Javascript | Library | Yes | Yes | No          |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | Active |C#       | Library             | Yes            | Parsed, but not fully analyzed and interpreted (still has data with unknown meaning)         | No          |
 | [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Abandoned | Python   | Library             | Yes            | In progress          | No          |
-| [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | Abandoned | PHP      | Library             | Yes            | In progress          | No          |
-| [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir)                                                  | Active | Elixir   | Library             | Yes            | In progress          | No          |
+| [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | Abandoned | PHP      | Library             | Yes            | No          | No          |
+| [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir)                                                  | Abandoned | Elixir   | Library             | Yes            | No          | No          |
 | [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | Semi-active | C++      | Desktop application | Yes            | No                   | No          |
 | [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | Abandoned | C#       | Desktop application | Yes            | No                   | No          |
 | [taylorfausak/octane](https://github.com/tfausak/octane)                                                   | Active | Haskell  | Library             | Yes            | Yes                   | No          |
