@@ -2,16 +2,19 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 | Project                                                                                                    | Status      | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|-------------|----------|----------------|----------------------|-------------|---|
-| [tfausak/octane](https://github.com/tfausak/octane) | Active | Haskell  | Library and CLI | Yes | Yes | Yes |
-| [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser)                      | Active |C#       | Library/Console App          | Yes            | Yes         | Yes          |
-| [joshua-arts/rocket-ruby](https://github.com/joshua-arts/rocket-ruby)                                                        | Active | Ruby   | Library             | Yes            | Yes                  | No          |
-| [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Active | Javascript | Library | Yes | Yes | No          |
-| [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases)                                 | Semi-active | C++      | Desktop application | Yes            | No                   | No          |
-| [Galile0/pyrope](https://github.com/Galile0/pyrope)                                                        | Abandoned | Python   | Library             | Yes            | Yes                  | No          |
-| [rlr/pyrope](https://github.com/rocket-league-replays/pyrope)                                                        | Abandoned | Python   | Library             | Yes            | Yes                  | No          |
-| [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser)                          | Abandoned | Python   | Library             | Yes            | In progress          | No          |
-| [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo)                                                  | Abandoned | PHP      | Library             | Yes            | No          | No          |
-| [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir)                                                  | Abandoned | Elixir   | Library             | Yes            | No          | No          |
-| [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager)                    | Abandoned | C#       | Desktop application | Yes            | No                   | No          |
-| [rlr/rocket-league-replay-parser](https://github.com/rocket-league-replays/rocket-league-replay-parser)  | Abandoned | Python   | Library             | Yes            | No          | No          |
+| [tfausak/rattletrap](https://github.com/https://github.com/tfausak/rattletrap) | Active | Haskell | Library and CLI | Yes | Yes | Yes |
+| [nickbabcock/rrrocket](https://github.com/nickbabcock/rrrocket) | Active | Rust | CLI | Yes | Yes | Yes |
+| [nickbabcock/boxcars](https://github.com/nickbabcock/boxcars) | Active | Rust | Library | Yes | Yes | Yes |
+| [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser) | Active |C#       | Library/Console App          | Yes            | Yes         | Yes          |
+| [tfausak/octane](https://github.com/tfausak/octane) | Abandoned | Haskell  | Library and CLI | Yes | Yes | Yes |
+| [joshua-arts/rocket-ruby](https://github.com/joshua-arts/rocket-ruby) | Abandoned | Ruby   | Library             | Yes            | Yes                  | No          |
+| [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Abandoned | Javascript | Library | Yes | Yes | No          |
+| [TcT2k/RLReplayManager](https://github.com/TcT2k/RLReplayManager/releases) | Abandoned | C++      | Desktop application | Yes            | No                   | No          |
+| [Galile0/pyrope](https://github.com/Galile0/pyrope) | Abandoned | Python   | Library             | Yes            | Yes                  | No          |
+| [rlr/pyrope](https://github.com/rocket-league-replays/pyrope) | Abandoned | Python   | Library             | Yes            | Yes                  | No          |
+| [markhildreth/rl_replay_parser](https://github.com/markhildreth/rl_replay_parser) | Abandoned | Python   | Library             | Yes            | In progress          | No          |
+| [rustyfausak/gizmo](https://github.com/rustyfausak/gizmo) | Abandoned | PHP      | Library             | Yes            | No          | No          |
+| [rustyfausak/gizmo-elixir](https://github.com/rustyfausak/gizmo-elixir) | Abandoned | Elixir   | Library             | Yes            | No          | No          |
+| [jonathanedgecombe/replay-manager](https://github.com/jonathanedgecombe/replay-manager) | Abandoned | C#       | Desktop application | Yes            | No                   | No          |
+| [rlr/rocket-league-replay-parser](https://github.com/rocket-league-replays/rocket-league-replay-parser) | Abandoned | Python   | Library             | Yes            | No          | No          |
 | [rlr/rocket-league-replay-parser-js](https://github.com/rocket-league-replays/rocket-league-replay-parser-js) | Abandoned | Javascript | Library | Yes | No | No          |
