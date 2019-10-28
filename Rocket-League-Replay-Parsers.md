@@ -2,7 +2,7 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 | Project                                                                                                    | Status      | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|-------------|----------|----------------|----------------------|-------------|---|
-| [tfausak/rattletrap](https://github.com/https://github.com/tfausak/rattletrap) | Active | Haskell | Library and CLI | Yes | Yes | Yes |
+| [tfausak/rattletrap](/https://github.com/tfausak/rattletrap) | Active | Haskell | Library and CLI | Yes | Yes | Yes |
 | [nickbabcock/rrrocket](https://github.com/nickbabcock/rrrocket) | Active | Rust | CLI | Yes | Yes | Yes |
 | [nickbabcock/boxcars](https://github.com/nickbabcock/boxcars) | Active | Rust | Library | Yes | Yes | Yes |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser) | Active |C#       | Library/Console App          | Yes            | Yes         | Yes          |
