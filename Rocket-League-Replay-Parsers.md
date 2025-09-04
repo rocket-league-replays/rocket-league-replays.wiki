@@ -2,12 +2,12 @@ There is an active discussion on the parsing of Rocket League replay files on th
 
 | Project                                                                                                    | Status      | Language | Type                | Parses header? | Parses network data? | Checks CRC? |
 |------------------------------------------------------------------------------------------------------------|-------------|----------|----------------|----------------------|-------------|---|
-| [tfausak/rattletrap](https://github.com/tfausak/rattletrap) | Active | Haskell | Library and CLI | Yes | Yes | Yes |
 | [nickbabcock/rrrocket](https://github.com/nickbabcock/rrrocket) | Active | Rust | CLI | Yes | Yes | Yes |
 | [nickbabcock/boxcars](https://github.com/nickbabcock/boxcars) | Active | Rust | Library | Yes | Yes | Yes |
 | [jjbott/RocketLeagueReplayParser](https://github.com/jjbott/RocketLeagueReplayParser) | Active |C#       | Library/Console App          | Yes            | Yes         | Yes          |
 | [Bakkes/CPPRP](https://github.com/Bakkes/CPPRP) | Active |C++       | Library and CLI         | Yes            | Yes         | Yes          |
 | [Drogebot/RocketRP](https://github.com/Drogebot/RocketRP) | Active |C#        | Library and CLI         | Yes            | Yes         | Yes          
+| [tfausak/rattletrap](https://github.com/tfausak/rattletrap) | Not Maintained | Haskell | Library and CLI | Yes | Yes | Yes |
 | [tfausak/octane](https://github.com/tfausak/octane) | Abandoned | Haskell  | Library and CLI | Yes | Yes | Yes |
 | [joshua-arts/rocket-ruby](https://github.com/joshua-arts/rocket-ruby) | Abandoned | Ruby   | Library             | Yes            | Yes                  | No          |
 | [calvinbaart/rl-replay](https://github.com/calvinbaart/rl-replay) | Abandoned | Javascript | Library | Yes | Yes | No          |
